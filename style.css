@@ -1,0 +1,204 @@
+body { 
+        color:rgb(0, 0, 0);
+        background-color:rgb(255, 220, 172);
+        background-image:url("https://img.freepik.com/free-vector/yellow-parchment_53876-91513.jpg?semt=ais_hybrid&w=740&q=80");
+        background-size: cover;
+    }
+    *, *::before, *::after {
+           box-sizing: border-box;
+    }
+
+    h1 { /* Main title */
+        color: rgb(0, 0, 0);
+        font-family: "Times New Roman", Times, serif;
+        font-size: 3.5rem; /* Usiamo i rem per i testi principali, più stabili */
+        width: 90%;
+        text-align: center;
+        margin: 10px auto;
+    }
+    header { /* Title container */
+        border-top: 4px ridge rgb(0, 39, 64);
+        border-bottom: 4px ridge rgb(0, 39, 64);            
+        background-color: rgb(255, 213, 129);
+        padding: 10px 0;
+    }
+
+    #all { /* All the tags in the "operative" section */
+        text-align: center;
+        width: 600px;      /* Larghezza fissa ideale su desktop */
+        max-width: 95%;    /* Diventa fluido se lo schermo si stringe */
+        height: auto;      /* L'altezza deve adattarsi al contenuto che cresce */
+        margin: 30px auto;
+        padding: 20px;     /* Spazio interno costante */
+        background-color: rgb(255, 252, 233);
+        border: 5px ridge brown;
+        border-radius: 15px;
+    }
+
+    #labIN, #output, #labSTEP { /* Input label */
+        font-size: 1.2rem;
+        color: black;
+        display: inline-block;
+        margin-bottom: 5px;
+    }
+
+    #IN { /* Input box */
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 1.1rem;
+        width: 80%;
+        max-width: 400px;
+        padding: 5px;
+        color: rgb(87, 1, 1);
+    }
+
+    #sliderZone {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    #step {
+        width: 60%;
+        max-width: 250px;
+    }
+
+    #stepShower {
+        font-size: 1.4rem;
+        font-family: sans-serif;
+        color: red;
+        font-weight: bold;
+    }
+
+    #buttonArea { /* Sezione con tutti i bottoni */
+        margin: 20px auto;
+    }
+
+    .action { /* Classe che accomuna tutti i bottoni */
+        width: 110px;
+        height: 45px;
+        border: 3px solid;
+        font-size: 1.1rem;
+        border-radius: 10px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        cursor: pointer;
+        margin: 0 5px;
+    }
+
+    #decifra {
+        background-color: rgb(222, 191, 178);
+        border-color: rgb(255, 98, 0);
+    }
+
+    #cripta {
+        border-color: rgb(255, 174, 0);
+        background-color: rgb(225, 200, 149);
+    }
+
+    #outputArea {
+        background-color: white;
+        margin-top: 20px;
+        width: 80%;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;  
+        padding: 10px;
+        border: 2px dashed brown;
+    }
+
+    #output {
+        word-break: break-all; /* Evita che testi lunghi cifrati escano dal box */
+    }
+
+    /* Qui ci sono le regole di stile della roba sotto. */
+    #Citazione {
+        text-align: center;
+        margin: 15px auto;
+        font-style: italic;
+        font-weight: lighter;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    #curiousTitle {
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: "Times New Roman", Times, serif;
+        margin-top: 15px;
+    }
+
+    #curiousBox {
+        border: 5px ridge rgb(185, 133, 70);
+        padding: 15px;
+        margin: 30px auto;
+        width: 900px;
+        max-width: 95%; /* Non esce mai dallo schermo verticale */
+        color: rgb(39, 39, 39);
+        background-color: rgba(216, 216, 216, 0.9); /* Leggera trasparenza per far vedere lo sfondo */
+    } 
+
+    #curiousBox p {
+        font-size: 1.1rem;
+        line-height: 1.5;
+        margin-top: 15px;
+    }
+
+    #curiousBox div {
+        margin: 0 10px 20px 10px;
+    }
+
+    #curiousBox #curiousImgArea {
+        float: right; 
+        width: 300px; 
+        margin: 0 10px 15px 30px;
+    }
+/* =======================================================
+   MEDIA QUERY CONDIZIONALE PER SCHERMI VERTICALI (PORTRAIT)
+   ======================================================= */
+@media (orientation: portrait) {
+    h1 {
+        font-size: 2.2rem; /* Ridimensiona il titolo per farlo stare in una riga/due */
+    }
+
+    #all {
+        width: 95%; /* Sfrutta quasi tutta la larghezza dello smartphone */
+        margin-top: 15px;
+        padding: 15px 10px;
+    }
+
+    /* Modifichiamo il Box Model degli input e pulsanti per il touch */
+    #IN, #outputArea {
+        width: 95%; /* Box più larghi e comodi da toccare */
+    }
+
+    .action {
+        width: 45%; /* I bottoni si dividono lo spazio orizzontale */
+        height: 50px; /* Più alti, più facili da premere col pollice */
+        font-size: 1.2rem;
+    }
+
+    #curiousTitle {
+        font-size: 1.6rem;
+    }
+
+    #curiousBox p {
+        font-size:1.0rem;
+        line-height:1.15;
+    }
+
+    #Citazione {
+        font-size: 0.95rem;
+        padding: 0 5px;
+        line-height:1.1;
+
+    }
+
+    #curiousBox #curiousImgArea {
+            float: none;
+            width: 70%;
+            max-width: 280px;
+            margin: 15px auto;
+        }
+
+        
+    
+}

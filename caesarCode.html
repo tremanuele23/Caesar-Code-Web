@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cifrario di Cesare </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+
+<body>
+    <header>
+        <h1> Caesar Code Encoder/Decoder </h1>
+    </header>
+
+    <main>
+        <fieldset id="all">
+            <label for="IN" id="labIN"> Messaggio da nascondere o da decifrare:</label> <br/><br/>     
+            <input type="text" id="IN" placeholder="Hello World"> <br/>
+            <div id="sliderZone">
+                <label for="step" id="labSTEP">Inserire lo step di sostituzione </label> <br/>
+                <input type="range" id="step" name="Step" min="1" max="25" value="3" oninput="aggiorna(this.value)"> <br/>
+                <output id="stepShower">3</output> <br/>
+            </div>
+                <div id="buttonArea">
+                <button id="decifra" class="action" onclick="decifra()">Decifra</button>
+                <button id="cripta" class="action" onclick="cripta()">Cripta</button> 
+            </div>
+                <fieldset id="outputArea"> 
+                    <label id="output">Testo trasformato</label>
+                </fieldset>
+            </fieldset>
+            
+        </main>
+        
+        <section id="curiousBox">
+            <h2 id="curiousTitle">Che cos'e' il Cifrario di Cesare?</h2>
+            <h3 id="Citazione">" Extant et ad Ciceronem, item ad familiares domesticis de rebus, in quibus, si qua occultius perferenda erant, <br/> per notas scripsit, id est sic structo litterarum ordine, ut nullum verbum effici posset: quae si qui investigare et persequi velit, quartam elementorum litteram, id est D pro A et perinde reliquas commutet. "<br/><br/> - Svetonio, De vita Caesarum (Libro I)</h3>
+            
+            <div style="overflow: auto; width: 100%;">
+                <div id="curiousImgArea">
+                    <img style="border: 2px ridge green; width: 100%; height: auto; display: block;" alt="Gaius Iulius Caesar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTakYYLAm4vrc1qS84jdJ0R8_9x3RKpxzx1yFmtJJ255TgerhrgA55Dhyry-QdkhiC3vIQY2bDOTmQnrros1cc_gStbuaFzYaIqZ6BuT-sqxr03TE450wBdYZ0jYv5p4t6qJCOind5ERk/s1600/cesare1.jpg" >
+                </div>
+                    <p> In crittografia, il cifrario di Cesare e' uno dei piu' antichi algoritmi crittografici di cui si abbia traccia storica. E' un cifrario a sostituzione monoalfabetica, in cui ogni lettera del testo in chiaro e' sostituita, nel testo cifrato, dalla lettera che si trova un certo numero di posizioni dopo nell'alfabeto. </p>
+                    <p> Il cifrario di Cesare prende il nome da Giulio Cesare, che lo utilizzava con l'intento di proteggere i suoi messaggi criptati. Grazie allo storico Svetonio sappiamo che Cesare utilizzava in genere una chiave di 3 per il cifrario, come nel caso della corrispondenza militare inviata alle truppe comandate da Quinto Tullio Cicerone. Al tempo era sicuro perche' gli avversari spesso non erano neanche in grado di leggere un testo in chiaro, men che mai uno cifrato; inoltre, non esistevano metodi di crittanalisi in grado di rompere tale codice, per quanto banale.   </p> 
+                    <p> Dalla scoperta dell'analisi delle frequenze da parte del matematico arabo Al-Kindi nell'XI secolo circa, tutti i cifrari di questo tipo sono divenuti molto semplici da rompere; nessuno e' adatto per comunicazioni sicure allo stato tecnologico attuale, ne' lo e' stato negli ultimi 1000 anni. </p>
+                    <p> Tuttavia, una forma di questo cifrario, chiamata ROT13, e' ancora usata oggi per offuscare parti di un messaggio in modo da non renderle immediatamente comprensibili. Conosciamo anche altri che usarono questo cifrario al tempo di Cesare: Augusto, suo nipote, lo utilizzava con chiave 1, ma senza ripartire da sinistra in caso di fine dell'alfabeto. Quindi, scriveva B per A, C per B ma usava AA per Z. </p>
+                    <p style="font-size:0.9rem; font-style:italic; font-family:'Courier New', Courier, monospace"> Src: Wikipedia </p>
+            
+                </div>
+            </div>
+            
+        </section>
+        
+        
+        
+</body>
